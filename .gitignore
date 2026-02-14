@@ -9,6 +9,8 @@ plugins/
 # Local data files
 data/
 pgdata/
+*.parquet
+*.csv
 
 # Python cache
 __pycache__/
