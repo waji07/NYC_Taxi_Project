@@ -4,6 +4,7 @@ airflow-env/
 airflow_home/
 logs/
 */logs/
+plugins/
 
 # Local data files
 data/
