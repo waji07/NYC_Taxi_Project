@@ -11,7 +11,7 @@ data/
 pgdata/
 *.parquet
 *.csv
-*.db
+nyc_taxi.db
 
 # Python cache
 __pycache__/
