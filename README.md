@@ -13,7 +13,6 @@ The pipeline downloads monthly datasets, cleans and transforms them, and loads t
 
 ## Project Structure
 
-
 ## Setup Instructions
 1. Install Docker Desktop (Linux containers mode).
 2. Start services:
@@ -21,12 +20,9 @@ The pipeline downloads monthly datasets, cleans and transforms them, and loads t
    docker-compose up airflow-init
    docker-compose up
 
-
 docker-compose run airflow-webserver airflow users create \
   --username admin --firstname Waji --lastname Admin \
   --role Admin --email admin@example.com --password admin
-
-
 
 ---
 
