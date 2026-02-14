@@ -1,0 +1,26 @@
+# Airflow logs
+airflow/
+airflow-env/
+airflow_home/
+logs/
+*/logs/
+
+# Local data files
+data/
+pgdata/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments / libs
+venv/
+env/
+lib/
+*.egg-info/
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
